@@ -379,6 +379,24 @@ img {
 }
 
 @media (max-width: 767px) {
+  #about,
+  #contact,
+  #about .soft-panel,
+  #contact .soft-panel,
+  #about [data-reveal],
+  #contact [data-reveal] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    overflow: visible;
+    position: relative;
+  }
+
   .mobile-nav-controls {
     min-width: 0;
     gap: 0.5rem;
@@ -462,6 +480,16 @@ img {
   #contact a {
     min-width: 0;
     max-width: 100%;
+  }
+
+  #about [href^="/documents/"],
+  #about [aria-disabled="true"] {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #contact {
+    padding-bottom: calc(48px + env(safe-area-inset-bottom));
   }
 }
 

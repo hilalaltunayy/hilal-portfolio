@@ -11,6 +11,7 @@ export function PageEffects() {
     const reduced = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
+    const mobile = window.matchMedia("(max-width: 767px)").matches;
 
     if (!registered) {
       gsap.registerPlugin(ScrollTrigger);
@@ -19,6 +20,20 @@ export function PageEffects() {
 
     const ctx = gsap.context(() => {
       gsap.utils.toArray<HTMLElement>("[data-reveal]").forEach((section) => {
+        const isMobileSafeSection =
+          mobile &&
+          (section.closest("#about") !== null ||
+            section.closest("#contact") !== null);
+
+        if (isMobileSafeSection) {
+          gsap.set(section, {
+            opacity: 1,
+            y: 0,
+            clearProps: "transform,visibility,filter,clipPath",
+          });
+          return;
+        }
+
         gsap.fromTo(
           section,
           { opacity: reduced ? 1 : 0, y: reduced ? 0 : 22 },
