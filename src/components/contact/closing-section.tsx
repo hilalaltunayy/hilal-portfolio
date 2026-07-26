@@ -20,14 +20,14 @@ export function ClosingSection({
       aria-labelledby="contact-label"
     >
       <div
-        className="soft-panel rounded-[2rem] px-5 py-6 sm:px-7 sm:py-7"
+        className="soft-panel contact-panel rounded-[2rem] px-5 py-6 sm:px-7 sm:py-7"
         data-reveal
       >
         <p id="contact-label" className="eyebrow">
           {dictionary.sections.contact}
         </p>
 
-        <div className="mt-5 grid gap-4 md:grid-cols-3">
+        <div className="contact-card-list mt-5 grid gap-4 md:grid-cols-3">
           {socials.map((item) => (
             <MagneticLink
               key={item.key}
@@ -38,9 +38,9 @@ export function ClosingSection({
                   ? `${dictionary.closing.email}: ${item.meta[lang]}`
                   : `${item.label}: ${item.meta[lang]}`
               }
-              className="w-full rounded-[1.4rem] border border-border px-5 py-4 text-sm font-semibold text-primary-text transition hover:bg-white/[0.04]"
+              className="contact-card w-full rounded-[1.4rem] border border-border px-5 py-4 text-sm font-semibold text-primary-text transition hover:bg-white/[0.04]"
             >
-              <span className="flex w-full items-center justify-between gap-4">
+              <span className="flex w-full min-w-0 items-center justify-between gap-4">
                 <span className="contact-link-label">
                   {item.key === "email" ? dictionary.closing.email : item.label}
                 </span>

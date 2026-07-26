@@ -471,8 +471,70 @@ img {
     box-shadow: 0 0 0 8px rgba(7, 7, 9, 0.9);
   }
 
+  .language-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 0.5rem;
+  }
+
+  .language-name,
+  .language-level {
+    justify-self: start;
+    min-width: 0;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .language-level {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    letter-spacing: 0.14em;
+  }
+
   .contact-link-label {
     white-space: nowrap;
+  }
+
+  .contact-panel {
+    padding-inline: 1.25rem;
+  }
+
+  .contact-card-list,
+  .magnetic-link-shell,
+  .magnetic-link,
+  .contact-card {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin-left: 0;
+    margin-right: 0;
+    left: auto;
+    right: auto;
+  }
+
+  .magnetic-link {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.65rem;
+    transform: none !important;
+    overflow: hidden;
+  }
+
+  .magnetic-link::before,
+  .magnetic-link::after {
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+  }
+
+  .magnetic-link-meta {
+    opacity: 1;
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   #contact .soft-panel,
@@ -490,6 +552,18 @@ img {
 
   #contact {
     padding-bottom: calc(48px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 767px) and (max-width: 389px) {
+  .contact-panel {
+    padding-inline: 1rem;
+  }
+}
+
+@media (max-width: 767px), (pointer: coarse) {
+  .magnetic-link {
+    transform: none !important;
   }
 }
 

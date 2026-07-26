@@ -75,10 +75,12 @@ export function AboutSection({
               {languageItems.map((item) => (
                 <div
                   key={item.label}
-                  className="flex items-center justify-between rounded-[1.2rem] border border-border px-4 py-4"
+                  className="language-row flex items-center justify-between rounded-[1.2rem] border border-border px-4 py-4"
                 >
-                  <span className="text-base font-semibold">{item.label}</span>
-                  <span className="mono text-[0.66rem] uppercase tracking-[0.18em] text-secondary-text">
+                  <span className="language-name text-base font-semibold">
+                    {item.label}
+                  </span>
+                  <span className="language-level mono text-[0.66rem] uppercase tracking-[0.18em] text-secondary-text">
                     {item.value}
                   </span>
                 </div>
