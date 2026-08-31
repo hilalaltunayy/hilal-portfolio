@@ -12,12 +12,13 @@ type NavigationProps = {
   socials: SocialLink[];
 };
 
-const sectionIds = [
-  ["work", "work"],
-  ["experience", "experience"],
-  ["capabilities", "capabilities"],
-  ["about", "about"],
-  ["contact", "contact"],
+const navigationItems = [
+  ["work", "#work", false],
+  ["experience", "#experience", false],
+  ["capabilities", "#capabilities", false],
+  ["about", "#about", false],
+  ["products", "https://demo.hilalaltunay.com", true],
+  ["contact", "#contact", false],
 ] as const;
 
 export function Navigation({ lang, dictionary, socials }: NavigationProps) {
@@ -59,10 +60,12 @@ export function Navigation({ lang, dictionary, socials }: NavigationProps) {
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex">
-            {sectionIds.map(([key, href]) => (
+            {navigationItems.map(([key, href, external]) => (
               <a
                 key={key}
-                href={`#${href}`}
+                href={href}
+                target={external ? "_blank" : undefined}
+                rel={external ? "noopener noreferrer" : undefined}
                 className="rounded-full px-4 py-2 text-sm text-secondary-text transition hover:text-primary-text"
               >
                 {dictionary.nav[key]}
@@ -112,10 +115,12 @@ export function Navigation({ lang, dictionary, socials }: NavigationProps) {
           >
             <div className="soft-panel mt-3 rounded-[1.5rem] p-4">
               <nav className="flex flex-col gap-2">
-                {sectionIds.map(([key, href]) => (
+                {navigationItems.map(([key, href, external]) => (
                   <a
                     key={key}
-                    href={`#${href}`}
+                    href={href}
+                    target={external ? "_blank" : undefined}
+                    rel={external ? "noopener noreferrer" : undefined}
                     onClick={() => setOpen(false)}
                     className="rounded-2xl px-4 py-3 text-sm text-secondary-text transition hover:bg-white/[0.04] hover:text-primary-text"
                   >

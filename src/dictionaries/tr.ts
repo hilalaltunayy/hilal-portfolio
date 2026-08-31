@@ -10,6 +10,7 @@ export const trDictionary = {
     experience: "Deneyim",
     capabilities: "Yetkinlikler",
     about: "Hakkımda",
+    products: "Ürünler",
     contact: "İletişim",
     language: "Dil",
     openMenu: "Menüyü aç",

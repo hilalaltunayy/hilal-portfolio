@@ -10,6 +10,7 @@ export const enDictionary = {
     experience: "Experience",
     capabilities: "Capabilities",
     about: "About",
+    products: "Products",
     contact: "Contact",
     language: "Language",
     openMenu: "Open menu",
