@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-label="Deneyim rotası: Arslan Bilgisayar, Aymos Automation, CND Studio Nasirus, Roketsan">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B17"/><stop offset="1" stop-color="#0E1533"/></linearGradient>
+<radialGradient id="gv" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#7C5CD6" stop-opacity="0.28"/><stop offset="1" stop-color="#7C5CD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc" cx="0" cy="1" r="0.6"><stop offset="0" stop-color="#0891B2" stop-opacity="0.22"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.085"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#C9B5F7"/><stop offset="1" stop-color="#F6D58E"/></linearGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2A2F6B" stop-opacity="0.95"/><stop offset="1" stop-color="#0A1024" stop-opacity="0.3"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A8D9FA" fill-opacity="0.06"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="st-cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.75"/><stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A8D9FA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#A8D9FA" stop-opacity="0.12"/><stop offset="1" stop-color="#A8D9FA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9B5F7" stop-opacity="0.75"/><stop offset="0.5" stop-color="#C9B5F7" stop-opacity="0.12"/><stop offset="1" stop-color="#C9B5F7" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6D58E" stop-opacity="0.75"/><stop offset="0.5" stop-color="#F6D58E" stop-opacity="0.12"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9EE6C9" stop-opacity="0.75"/><stop offset="0.5" stop-color="#9EE6C9" stop-opacity="0.12"/><stop offset="1" stop-color="#9EE6C9" stop-opacity="0.45"/></linearGradient>
+</defs>
+<clipPath id="clip"><rect width="1280" height="330" rx="24"/></clipPath>
+<g clip-path="url(#clip)">
+<rect width="1280" height="330" fill="url(#bg)"/><rect width="1280" height="330" fill="url(#gv)"/>
+<rect width="1280" height="330" fill="url(#gc)"/><rect width="1280" height="330" fill="url(#dots)"/>
+<text x="48" y="52" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="4">DENEYİM ROTASI</text>
+<line x1="70" y1="104" x2="1240" y2="104" stroke="#A8D9FA" stroke-opacity="0.15" stroke-width="2"/>
+<line x1="70" y1="104" x2="985" y2="104" stroke="url(#spectrum)" stroke-width="2.5"/>
+<circle r="4.5" fill="#FFFFFF"><animateMotion dur="5s" repeatCount="indefinite" path="M70,104 L985,104"/><animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="70" cy="104" r="9" fill="#0B1426" stroke="#A8D9FA" stroke-width="2"/><circle cx="70" cy="104" r="3.5" fill="#A8D9FA"/>
+<rect x="88.0" y="93" width="83.1" height="22" rx="11.0" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="129.6" y="106" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="500" fill="#A8D9FA" text-anchor="middle" >İLK DENEYİM</text>
+<rect x="40" y="128" width="284" height="170" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="40" y="128" width="284" height="170" rx="16" fill="url(#glass)" stroke="url(#st-sky)" stroke-width="1.3"/>
+<line x1="56" y1="129" x2="308" y2="129" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="304" y="162" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#A8D9FA" text-anchor="end" fill-opacity="0.3">01</text>
+<text x="60" y="164" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1FA" text-anchor="start" >Arslan Bilgisayar</text>
+<text x="60" y="186" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1FA" text-anchor="start" >ve Siber Güvenlik</text>
+<text x="60" y="214" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#A8D9FA" text-anchor="start" >İlk Gönüllü Teknik Deneyim</text>
+<text x="60" y="240" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >Donanım · Sunucu Sistemleri</text>
+<text x="60" y="259" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >Ağ ve Teknik Destek</text>
+<circle cx="375" cy="104" r="9" fill="#0B1426" stroke="#9EE6C9" stroke-width="2"/><circle cx="375" cy="104" r="3.5" fill="#9EE6C9"/>
+<rect x="345" y="128" width="284" height="170" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="345" y="128" width="284" height="170" rx="16" fill="url(#glass)" stroke="url(#st-mint)" stroke-width="1.3"/>
+<line x1="361" y1="129" x2="613" y2="129" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="609" y="162" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#9EE6C9" text-anchor="end" fill-opacity="0.3">02</text>
+<text x="365" y="164" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1FA" text-anchor="start" >Aymos Automation</text>
+<text x="365" y="192" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#9EE6C9" text-anchor="start" >1. Yaz Stajı · Endüstriyel Otomasyon</text>
+<text x="365" y="218" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >PLC · Makine Sağlığı</text>
+<text x="365" y="237" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >Endüstriyel Veri Analizi</text>
+<circle cx="680" cy="104" r="9" fill="#0B1426" stroke="#C9B5F7" stroke-width="2"/><circle cx="680" cy="104" r="3.5" fill="#C9B5F7"/>
+<rect x="650" y="128" width="284" height="170" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="650" y="128" width="284" height="170" rx="16" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="666" y1="129" x2="918" y2="129" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="914" y="162" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#C9B5F7" text-anchor="end" fill-opacity="0.3">03</text>
+<text x="670" y="164" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1FA" text-anchor="start" >CND Studio · Nasirus</text>
+<text x="670" y="192" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C9B5F7" text-anchor="start" >Part-Time Yazılım Geliştirme</text>
+<text x="670" y="218" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >Web · E-Ticaret · Dijital Yayın</text>
+<text x="670" y="237" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >AI otomasyonu · Vektör DB</text>
+<circle cx="985" cy="104" r="9" fill="none" stroke="#F6D58E" stroke-width="2"><animate attributeName="r" values="9;24" dur="1.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="985" cy="104" r="9" fill="#0B1426" stroke="#F6D58E" stroke-width="2"/><circle cx="985" cy="104" r="3.5" fill="#F6D58E"/>
+<rect x="1003.0" y="93" width="70.9" height="22" rx="11.0" fill="#F6D58E" fill-opacity="0.08" stroke="#F6D58E" stroke-opacity="0.38"/>
+<text x="1038.5" y="106" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="500" fill="#F6D58E" text-anchor="middle" >EN GÜNCEL</text>
+<rect x="955" y="128" width="284" height="170" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="955" y="128" width="284" height="170" rx="16" fill="url(#glass)" stroke="url(#st-amber)" stroke-width="1.3"/>
+<line x1="971" y1="129" x2="1223" y2="129" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="1219" y="162" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="22" font-weight="700" fill="#F6D58E" text-anchor="end" fill-opacity="0.3">04</text>
+<text x="975" y="164" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#E6F1FA" text-anchor="start" >Roketsan</text>
+<text x="975" y="192" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F6D58E" text-anchor="start" >2. Yaz Stajı · Modelleme ve Simülasyon</text>
+<text x="975" y="218" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >Füze Modelleme ve</text>
+<text x="975" y="237" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8FA6BF" text-anchor="start" >Simülasyon Sistemleri</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="328.5" rx="24" fill="none" stroke="#A8D9FA" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>

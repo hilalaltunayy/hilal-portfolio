@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="404" viewBox="0 0 1280 404" role="img" aria-label="Featured projects: Partial-Observation World Model, ASI to SIMDIS Converter, IREC Avionics and Telemetry">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B17"/><stop offset="1" stop-color="#0E1533"/></linearGradient>
+<radialGradient id="gv" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#7C5CD6" stop-opacity="0.28"/><stop offset="1" stop-color="#7C5CD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc" cx="0" cy="1" r="0.6"><stop offset="0" stop-color="#0891B2" stop-opacity="0.22"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.085"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#C9B5F7"/><stop offset="1" stop-color="#F6D58E"/></linearGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2A2F6B" stop-opacity="0.95"/><stop offset="1" stop-color="#0A1024" stop-opacity="0.3"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A8D9FA" fill-opacity="0.06"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="st-cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.75"/><stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A8D9FA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#A8D9FA" stop-opacity="0.12"/><stop offset="1" stop-color="#A8D9FA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9B5F7" stop-opacity="0.75"/><stop offset="0.5" stop-color="#C9B5F7" stop-opacity="0.12"/><stop offset="1" stop-color="#C9B5F7" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6D58E" stop-opacity="0.75"/><stop offset="0.5" stop-color="#F6D58E" stop-opacity="0.12"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9EE6C9" stop-opacity="0.75"/><stop offset="0.5" stop-color="#9EE6C9" stop-opacity="0.12"/><stop offset="1" stop-color="#9EE6C9" stop-opacity="0.45"/></linearGradient>
+</defs>
+<clipPath id="clip"><rect width="1280" height="404" rx="24"/></clipPath>
+<g clip-path="url(#clip)">
+<rect width="1280" height="404" fill="url(#bg)"/><rect width="1280" height="404" fill="url(#gv)"/>
+<rect width="1280" height="404" fill="url(#gc)"/><rect width="1280" height="404" fill="url(#dots)"/>
+<text x="48" y="52" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="4">FEATURED PROJECTS</text>
+<rect x="60" y="86" width="340" height="280" rx="18" fill="#22D3EE" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="40" y="76" width="380" height="300" rx="18" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="40" y="76" width="380" height="300" rx="18" fill="url(#glass)" stroke="url(#st-cyan)" stroke-width="1.3"/>
+<line x1="58" y1="77" x2="402" y2="77" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="66" y="100" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="66" y="111" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="66" y="122" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="66" y="133" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="77" y="100" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="77" y="111" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="77" y="122" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="77" y="133" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="88" y="100" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="88" y="111" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="88" y="122" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="88" y="133" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="99" y="100" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="99" y="111" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="99" y="122" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="99" y="133" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="110" y="100" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="110" y="111" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="110" y="122" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="110" y="133" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="121" y="100" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="121" y="111" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="121" y="122" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect x="121" y="133" width="9" height="9" rx="2" fill="#A8D9FA" fill-opacity="0.12"/>
+<rect width="31" height="31" rx="4" fill="#22D3EE" fill-opacity="0.18" stroke="#22D3EE" stroke-width="1.4"><animate attributeName="x" values="65;98;98;65;65" dur="6s" repeatCount="indefinite"/><animate attributeName="y" values="99;99;110;110;99" dur="6s" repeatCount="indefinite"/></rect>
+<circle r="3.2" fill="#F6D58E"><animate attributeName="cx" values="81;114;114;81;81" dur="6s" repeatCount="indefinite"/><animate attributeName="cy" values="115;115;126;126;115" dur="6s" repeatCount="indefinite"/></circle>
+<text x="394" y="128" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="32" font-weight="700" fill="#22D3EE" text-anchor="end" fill-opacity="0.35">01</text>
+<text x="66" y="180" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#E6F1FA" text-anchor="start" >Partial-Observation World Model</text>
+<text x="66" y="202" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#22D3EE" text-anchor="start" >AI · World Models</text>
+<text x="66" y="230" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >State representation, future-state</text>
+<text x="66" y="250" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >prediction and decision-making under</text>
+<text x="66" y="270" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >limited local observation</text>
+<rect x="66.0" y="300" width="60.8" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="96.4" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >PyTorch</text>
+<rect x="132.8" y="300" width="35.2" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="150.4" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >GRU</text>
+<rect x="174.1" y="300" width="28.8" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="188.5" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >RL</text>
+<line x1="66" y1="324" x2="394" y2="324" stroke="#22D3EE" stroke-opacity="0.15"/>
+<rect x="66.0" y="336" width="131.3" height="22.5" rx="11.25" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.38"/>
+<text x="131.6" y="349.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#22D3EE" text-anchor="middle" >ACTIVE DEVELOPMENT</text>
+<rect x="470" y="86" width="340" height="280" rx="18" fill="#C9B5F7" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="450" y="76" width="380" height="300" rx="18" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="450" y="76" width="380" height="300" rx="18" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="468" y1="77" x2="812" y2="77" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<rect x="476" y="108" width="30" height="26" rx="6" fill="none" stroke="#C9B5F7" stroke-opacity="0.8"/>
+<text x="491" y="125" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#C9B5F7" text-anchor="middle" >ASI</text>
+<rect x="528" y="108" width="40" height="26" rx="6" fill="#C9B5F7" fill-opacity="0.15" stroke="#C9B5F7"/>
+<text x="548" y="125" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="8" font-weight="700" fill="#C9B5F7" text-anchor="middle" >SIMDIS</text>
+<line x1="508" y1="121" x2="526" y2="121" stroke="#C9B5F7" stroke-opacity="0.5" stroke-dasharray="2 3"/>
+<rect width="5" height="5" rx="1" fill="#F6D58E" y="118.5"><animate attributeName="x" values="506;524" dur="1.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect width="5" height="5" rx="1" fill="#F6D58E" y="118.5"><animate attributeName="x" values="506;524" dur="1.2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></rect>
+<rect width="5" height="5" rx="1" fill="#F6D58E" y="118.5"><animate attributeName="x" values="506;524" dur="1.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.8s" repeatCount="indefinite"/></rect>
+<text x="804" y="128" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="32" font-weight="700" fill="#C9B5F7" text-anchor="end" fill-opacity="0.35">02</text>
+<text x="476" y="180" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#E6F1FA" text-anchor="start" >ASI → SIMDIS Converter</text>
+<text x="476" y="202" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#C9B5F7" text-anchor="start" >Missile Modelling · Simulation</text>
+<text x="476" y="230" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >Scenario data pipeline converting</text>
+<text x="476" y="250" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >structured ASI records into SIMDIS-</text>
+<text x="476" y="270" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >compatible outputs, with querying</text>
+<rect x="476.0" y="300" width="35.2" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="493.6" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >C++</text>
+<rect x="517.2" y="300" width="54.4" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="544.4" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >SIMDIS</text>
+<rect x="577.6" y="300" width="41.6" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="598.5" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >TOML</text>
+<line x1="476" y1="324" x2="804" y2="324" stroke="#C9B5F7" stroke-opacity="0.15"/>
+<rect x="476.0" y="336" width="67.2" height="22.5" rx="11.25" fill="#C9B5F7" fill-opacity="0.08" stroke="#C9B5F7" stroke-opacity="0.38"/>
+<text x="509.6" y="349.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#C9B5F7" text-anchor="middle" >ROKETSAN</text>
+<rect x="880" y="86" width="340" height="280" rx="18" fill="#F6D58E" fill-opacity="0.06" filter="url(#blur)"/>
+<rect x="860" y="76" width="380" height="300" rx="18" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="860" y="76" width="380" height="300" rx="18" fill="url(#glass)" stroke="url(#st-amber)" stroke-width="1.3"/>
+<line x1="878" y1="77" x2="1222" y2="77" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<path d="M892,140 Q916,134 938,102" fill="none" stroke="#F6D58E" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+<path d="M886,142 l6,-8 l6,8 z" fill="none" stroke="#A8D9FA" stroke-opacity="0.8"/>
+<circle r="3.5" fill="#F6D58E"><animateMotion dur="3s" repeatCount="indefinite" path="M892,140 Q916,134 938,102"/></circle>
+<circle cx="892" cy="134" r="4" fill="none" stroke="#22D3EE"><animate attributeName="r" values="4;22" dur="1.8s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.8;0" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="892" cy="134" r="4" fill="none" stroke="#22D3EE"><animate attributeName="r" values="4;22" dur="1.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.8;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="892" cy="134" r="4" fill="none" stroke="#22D3EE"><animate attributeName="r" values="4;22" dur="1.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.8;0" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+<text x="1214" y="128" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="32" font-weight="700" fill="#F6D58E" text-anchor="end" fill-opacity="0.35">03</text>
+<text x="886" y="180" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#E6F1FA" text-anchor="start" >IREC Avionics &amp; Telemetry</text>
+<text x="886" y="202" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#F6D58E" text-anchor="start" >Avionics · Telemetry · Ground Station</text>
+<text x="886" y="230" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >Team project integrating rocket</text>
+<text x="886" y="250" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >avionics, telemetry, sensors and the</text>
+<text x="886" y="270" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#8FA6BF" text-anchor="start" >ground-station link as one system</text>
+<rect x="886.0" y="300" width="73.6" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="922.8" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >Telemetry</text>
+<rect x="965.6" y="300" width="60.8" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="996.1" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >Sensors</text>
+<rect x="1032.5" y="300" width="105.7" height="22.5" rx="11.25" fill="#A8D9FA" fill-opacity="0.08" stroke="#A8D9FA" stroke-opacity="0.38"/>
+<text x="1085.3" y="313.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#A8D9FA" text-anchor="middle" >Ground station</text>
+<line x1="886" y1="324" x2="1214" y2="324" stroke="#F6D58E" stroke-opacity="0.15"/>
+<rect x="886.0" y="336" width="99.3" height="22.5" rx="11.25" fill="#F6D58E" fill-opacity="0.08" stroke="#F6D58E" stroke-opacity="0.38"/>
+<text x="935.6" y="349.5" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#F6D58E" text-anchor="middle" >FINALIST TEAM</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="402.5" rx="24" fill="none" stroke="#A8D9FA" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>
