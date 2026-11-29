@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Capability constellation: AI, world models, simulation, autonomous systems, computer vision, industrial software, web and data systems">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B17"/><stop offset="1" stop-color="#0E1533"/></linearGradient>
+<radialGradient id="gv" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#7C5CD6" stop-opacity="0.28"/><stop offset="1" stop-color="#7C5CD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc" cx="0" cy="1" r="0.6"><stop offset="0" stop-color="#0891B2" stop-opacity="0.22"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.085"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/></linearGradient>
+<linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#C9B5F7"/><stop offset="1" stop-color="#F6D58E"/></linearGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2A2F6B" stop-opacity="0.95"/><stop offset="1" stop-color="#0A1024" stop-opacity="0.3"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A8D9FA" fill-opacity="0.06"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="st-cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.75"/><stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A8D9FA" stop-opacity="0.75"/><stop offset="0.5" stop-color="#A8D9FA" stop-opacity="0.12"/><stop offset="1" stop-color="#A8D9FA" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9B5F7" stop-opacity="0.75"/><stop offset="0.5" stop-color="#C9B5F7" stop-opacity="0.12"/><stop offset="1" stop-color="#C9B5F7" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6D58E" stop-opacity="0.75"/><stop offset="0.5" stop-color="#F6D58E" stop-opacity="0.12"/><stop offset="1" stop-color="#F6D58E" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="st-mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9EE6C9" stop-opacity="0.75"/><stop offset="0.5" stop-color="#9EE6C9" stop-opacity="0.12"/><stop offset="1" stop-color="#9EE6C9" stop-opacity="0.45"/></linearGradient>
+</defs>
+<clipPath id="clip"><rect width="1280" height="640" rx="24"/></clipPath>
+<g clip-path="url(#clip)">
+<rect width="1280" height="640" fill="url(#bg)"/><rect width="1280" height="640" fill="url(#gv)"/>
+<rect width="1280" height="640" fill="url(#gc)"/><rect width="1280" height="640" fill="url(#dots)"/>
+<text x="48" y="52" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13" font-weight="600" fill="#22D3EE" text-anchor="start" letter-spacing="4">CAPABILITY CONSTELLATION</text>
+<line x1="640" y1="128" x2="951" y2="190" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="951" y1="190" x2="1080" y2="340" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="1080" y1="340" x2="951" y2="490" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="951" y1="490" x2="640" y2="552" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="640" y1="552" x2="329" y2="490" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="329" y1="490" x2="200" y2="340" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="200" y1="340" x2="329" y2="190" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="329" y1="190" x2="640" y2="128" stroke="#A8D9FA" stroke-opacity="0.08"/>
+<line x1="640" y1="340" x2="640" y2="128" stroke="#22D3EE" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#22D3EE"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite" path="M640,340 L640,128"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.00s" repeatCount="indefinite"/></circle>
+<rect x="518" y="86" width="244" height="84" rx="20" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="522" y="90" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="522" y="90" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-cyan)" stroke-width="1.3"/>
+<line x1="538" y1="91" x2="742" y2="91" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="542" cy="117" r="4.5" fill="#22D3EE"/>
+<text x="556" y="122" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Artificial Intelligence</text>
+<text x="542" y="146" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >ML · Deep Learning · Neural Nets</text>
+<line x1="640" y1="340" x2="951" y2="190" stroke="#C9B5F7" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#C9B5F7"><animateMotion dur="2.6s" begin="0.33s" repeatCount="indefinite" path="M640,340 L951,190"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.33s" repeatCount="indefinite"/></circle>
+<rect x="829" y="148" width="244" height="84" rx="20" fill="none" stroke="#C9B5F7" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="2.0s" repeatCount="indefinite"/></rect>
+<rect x="833" y="152" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="833" y="152" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="849" y1="153" x2="1053" y2="153" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="853" cy="179" r="4.5" fill="#C9B5F7"/>
+<text x="867" y="184" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >World Models</text>
+<text x="853" y="208" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >GRU · Latent State · Prediction</text>
+<line x1="640" y1="340" x2="1080" y2="340" stroke="#F6D58E" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#F6D58E"><animateMotion dur="2.6s" begin="0.66s" repeatCount="indefinite" path="M640,340 L1080,340"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.66s" repeatCount="indefinite"/></circle>
+<rect x="958" y="298" width="244" height="84" rx="20" fill="none" stroke="#F6D58E" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="4.0s" repeatCount="indefinite"/></rect>
+<rect x="962" y="302" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="962" y="302" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-amber)" stroke-width="1.3"/>
+<line x1="978" y1="303" x2="1182" y2="303" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="982" cy="329" r="4.5" fill="#F6D58E"/>
+<text x="996" y="334" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Modelling &amp; Simulation</text>
+<text x="982" y="358" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >C++ · Digital Twin · SIMDIS</text>
+<line x1="640" y1="340" x2="951" y2="490" stroke="#9EE6C9" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#9EE6C9"><animateMotion dur="2.6s" begin="0.99s" repeatCount="indefinite" path="M640,340 L951,490"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.99s" repeatCount="indefinite"/></circle>
+<rect x="829" y="448" width="244" height="84" rx="20" fill="none" stroke="#9EE6C9" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="6.0s" repeatCount="indefinite"/></rect>
+<rect x="833" y="452" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="833" y="452" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-mint)" stroke-width="1.3"/>
+<line x1="849" y1="453" x2="1053" y2="453" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="853" cy="479" r="4.5" fill="#9EE6C9"/>
+<text x="867" y="484" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Autonomous Systems</text>
+<text x="853" y="508" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >Perception · Planning · Fusion</text>
+<line x1="640" y1="340" x2="640" y2="552" stroke="#22D3EE" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#22D3EE"><animateMotion dur="2.6s" begin="1.32s" repeatCount="indefinite" path="M640,340 L640,552"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.32s" repeatCount="indefinite"/></circle>
+<rect x="518" y="510" width="244" height="84" rx="20" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="8.0s" repeatCount="indefinite"/></rect>
+<rect x="522" y="514" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="522" y="514" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-cyan)" stroke-width="1.3"/>
+<line x1="538" y1="515" x2="742" y2="515" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="542" cy="541" r="4.5" fill="#22D3EE"/>
+<text x="556" y="546" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Computer Vision</text>
+<text x="542" y="570" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >OpenCV · YOLO · Detection</text>
+<line x1="640" y1="340" x2="329" y2="490" stroke="#F6D58E" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#F6D58E"><animateMotion dur="2.6s" begin="1.65s" repeatCount="indefinite" path="M640,340 L329,490"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.65s" repeatCount="indefinite"/></circle>
+<rect x="207" y="448" width="244" height="84" rx="20" fill="none" stroke="#F6D58E" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="10.0s" repeatCount="indefinite"/></rect>
+<rect x="211" y="452" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="211" y="452" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-amber)" stroke-width="1.3"/>
+<line x1="227" y1="453" x2="431" y2="453" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="231" cy="479" r="4.5" fill="#F6D58E"/>
+<text x="245" y="484" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Industrial Software</text>
+<text x="231" y="508" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >C# · PLC Data · Monitoring</text>
+<line x1="640" y1="340" x2="200" y2="340" stroke="#C9B5F7" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#C9B5F7"><animateMotion dur="2.6s" begin="1.98s" repeatCount="indefinite" path="M640,340 L200,340"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.98s" repeatCount="indefinite"/></circle>
+<rect x="78" y="298" width="244" height="84" rx="20" fill="none" stroke="#C9B5F7" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="12.0s" repeatCount="indefinite"/></rect>
+<rect x="82" y="302" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="82" y="302" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-violet)" stroke-width="1.3"/>
+<line x1="98" y1="303" x2="302" y2="303" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="102" cy="329" r="4.5" fill="#C9B5F7"/>
+<text x="116" y="334" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Web Development</text>
+<text x="102" y="358" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >TypeScript · PHP · MySQL</text>
+<line x1="640" y1="340" x2="329" y2="190" stroke="#A8D9FA" stroke-opacity="0.22" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="16;0" dur="1.4s" repeatCount="indefinite"/></line>
+<circle r="3" fill="#A8D9FA"><animateMotion dur="2.6s" begin="2.31s" repeatCount="indefinite" path="M640,340 L329,190"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="2.31s" repeatCount="indefinite"/></circle>
+<rect x="207" y="148" width="244" height="84" rx="20" fill="none" stroke="#A8D9FA" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="16s" begin="14.0s" repeatCount="indefinite"/></rect>
+<rect x="211" y="152" width="236" height="76" rx="16" fill="#0B1426" fill-opacity="0.6"/>
+<rect x="211" y="152" width="236" height="76" rx="16" fill="url(#glass)" stroke="url(#st-sky)" stroke-width="1.3"/>
+<line x1="227" y1="153" x2="431" y2="153" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<circle cx="231" cy="179" r="4.5" fill="#A8D9FA"/>
+<text x="245" y="184" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#E6F1FA" text-anchor="start" >Data Systems</text>
+<text x="231" y="208" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#8FA6BF" text-anchor="start" >SQL · Vector Databases</text>
+<circle cx="640" cy="340" r="78" fill="url(#core)" stroke="#C9B5F7" stroke-opacity="0.5"/>
+<circle cx="640" cy="340" r="78" fill="none" stroke="#C9B5F7" stroke-width="2"><animate attributeName="r" values="78;100" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.6;0" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="640" y="336" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#E6F1FA" text-anchor="middle" letter-spacing="2">CAPABILITY</text>
+<text x="640" y="356" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#C9B5F7" text-anchor="middle" letter-spacing="2">MAP</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="638.5" rx="24" fill="none" stroke="#A8D9FA" stroke-opacity="0.16" stroke-width="1.5"/>
+</svg>
